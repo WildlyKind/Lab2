@@ -8,10 +8,14 @@ public final class IcyWind extends SpecialMove{
     }
 
     @Override
-    protected void applyOppEffects(Pokemon p){
+    //protected void applyOppEffects(Pokemon p){
         //p.setMod(Stat.SPEED, -1);
         //int hp = (int) p.getHP(); 
-        p.setMod(Stat.HP, +100);
+        //p.setMod(Stat.HP, +100);
+    //}
+
+    protected void applyOppDamage(Pokemon def, double damage) {
+        def.setMod(Stat.HP, (int) def.getHP()+1);
     }
 
 
